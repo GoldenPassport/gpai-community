@@ -10,9 +10,23 @@ body:
     id: type
     attributes:
       label: Question type
-      options: [noul, score, choice, lang, process, check]
+      description: As the docs name them, with the API type in brackets.
+      options:
+        - Yes or no (noul)
+        - A scale (score)
+        - A choice (choice)
+        - Words (lang, wrap)
+        - Checks (check)
+        - Compose a message (compose)
+        - About a case (assess_case, assess_completeness, next_step and the others)
+        - Not sure
     validations:
       required: true
+  - type: input
+    id: which
+    attributes:
+      label: Which case question?
+      description: Only for About a case, such as next_step.
   - type: textarea
     id: need
     attributes:

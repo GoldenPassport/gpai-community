@@ -1,0 +1,41 @@
+name: Report a bug
+description: Something in the app, the API or the docs that does not work as it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting it. Please use invented examples only, never real customer data or tokens.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Playground, Processes, Checks, Traces and usage, API and tokens, Agents over MCP, Self hosting, Docs, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: The steps, so someone else can do the same.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Any message shown, word for word.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: An invented example
+      description: A state, a request or a case that shows it, with nothing real in it.
+      render: json
