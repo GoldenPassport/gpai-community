@@ -1,5 +1,11 @@
 # Golden Passport AI community
 
+[![Open Golden Passport AI](https://img.shields.io/badge/Open-Golden%20Passport%20AI-8a6424?style=for-the-badge)](https://ai.goldenpassport.com)
+[![Docs](https://img.shields.io/badge/Read-the%20docs-2a62d4?style=for-the-badge)](https://docs.goldenpassport.com)
+
+**[Open Golden Passport AI](https://ai.goldenpassport.com)** · [Docs](https://docs.goldenpassport.com) ·
+[goldenpassport.com](https://goldenpassport.com) · [Community](https://github.com/GoldenPassport/gpai-community)
+
 Ideas, requests and questions for [Golden Passport AI](https://goldenpassport.com): ask a decision model questions
 about a case, design processes and checks, and see every decision traced.
 
