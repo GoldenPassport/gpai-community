@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Talk an idea through first
+    url: https://github.com/GoldenPassport/gpai-community/discussions
+    about: Not sure yet? Start a discussion and shape it with others.
+  - name: Read the docs
+    url: https://docs.goldenpassport.com
+    about: How the question types, processes and checks work today.

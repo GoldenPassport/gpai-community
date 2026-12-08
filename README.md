@@ -1,0 +1,23 @@
+# Golden Passport AI community
+
+Ideas, requests and questions for [Golden Passport AI](https://goldenpassport.com): ask a decision model questions
+about a case, design processes and checks, and see every decision traced.
+
+## Ask for something
+
+- **[Extend a question type](../../issues/new?template=extend-question-type.yml)**: a new setting, option or output for
+  noul, score, choice, lang, process or check.
+- **[Propose a new question type](../../issues/new?template=new-question-type.yml)**: a different way of asking the
+  model, with what it reads and what it answers.
+- **[Request a feature](../../issues/new?template=feature-request.yml)**: anything else in the app, the Playground,
+  processes, checks or the docs.
+- **Talk it through first** in [Discussions](../../discussions): half-formed ideas are welcome there.
+
+Before asking, a quick look through the [open requests](../../issues) helps: add a 👍 to one you want too.
+
+## Good to know
+
+- The docs are at [docs.goldenpassport.com](https://docs.goldenpassport.com), including
+  [the question types](https://docs.goldenpassport.com/questions/overview/).
+- Please never post real customer data, case details or API tokens. Invented examples are perfect.
+- Be kind: see the [code of conduct](CODE_OF_CONDUCT.md).

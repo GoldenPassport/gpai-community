@@ -1,0 +1,30 @@
+name: Request a feature
+description: Anything else in the app, the Playground, processes, checks or the docs.
+title: "[Feature] "
+labels: ["feature"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the idea. Please use invented examples only, never real customer data or tokens.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Playground, Processes, Checks, Traces and usage, API and tokens, Self hosting, Docs, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do?
+      description: The problem first, then any idea for the answer.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you manage today?

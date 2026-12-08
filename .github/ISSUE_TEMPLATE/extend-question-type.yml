@@ -1,0 +1,40 @@
+name: Extend a question type
+description: A new setting, option or output for a question type that exists today.
+title: "[Extend] "
+labels: ["question type", "extend"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the idea. Please use invented examples only, never real customer data or tokens.
+  - type: dropdown
+    id: type
+    attributes:
+      label: Question type
+      options: [noul, score, choice, lang, process, check]
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do?
+      description: The task or decision, in your words. What can't you do today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you add or change?
+      description: A setting, an option, a different answer shape. Rough is fine.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: An example
+      description: A state and the questions you would ask, and the answer you would expect back (JSON is welcome).
+      render: json
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you manage today?
+      description: A workaround, another tool, or not at all.

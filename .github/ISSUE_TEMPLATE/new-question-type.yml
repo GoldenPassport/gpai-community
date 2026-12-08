@@ -1,0 +1,56 @@
+name: Propose a new question type
+description: A different way of asking the model, with what it reads and what it answers.
+title: "[New type] "
+labels: ["question type", "new type"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Question types come in three groups: primitives (one reading by the model, one answer), transforms (data into
+        words, no model) and composites (built from primitives and rules). See
+        [the question types](https://docs.goldenpassport.com/questions/overview/). Please use invented examples only.
+  - type: input
+    id: name
+    attributes:
+      label: A working name
+      placeholder: "e.g. rank, extract, compare"
+    validations:
+      required: true
+  - type: dropdown
+    id: group
+    attributes:
+      label: Which group would it be in?
+      options: [Primitive, Transform, Composite, Not sure]
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What decision or task is it for?
+      description: Why the existing types can't do it, or do it badly.
+    validations:
+      required: true
+  - type: textarea
+    id: reads
+    attributes:
+      label: What it reads
+      description: The state it needs, such as a customer's message, a case or a document.
+    validations:
+      required: true
+  - type: textarea
+    id: answers
+    attributes:
+      label: What it answers
+      description: The shape of the answer (a yes or no, a number, one of a list, some text, a list of items) and how sure it is.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: An example request and answer
+      render: json
+  - type: textarea
+    id: trust
+    attributes:
+      label: How would you know the answer is right?
+      description: How you would test it, or what a wrong answer would cost.
