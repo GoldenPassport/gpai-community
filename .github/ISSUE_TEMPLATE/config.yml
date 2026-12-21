@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/GoldenPassport/gpai-community/security/advisories/new
+    about: Only you and the maintainers can see it. Please do not open a public issue for it.
   - name: Talk an idea through first
     url: https://github.com/GoldenPassport/gpai-community/discussions
     about: Not sure yet? Start a discussion and shape it with others.
