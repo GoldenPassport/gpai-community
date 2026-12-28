@@ -10,6 +10,10 @@ in the docs, or from here:
 | [Check a letter before it goes](https://colab.research.google.com/github/GoldenPassport/gpai-community/blob/main/cookbooks/check-a-letter.ipynb) | Holds a letter to your own list of checks, then sends it, holds it, or passes it to a person. |
 | [A morning report of cases at risk](https://colab.research.google.com/github/GoldenPassport/gpai-community/blob/main/cookbooks/cases-at-risk.ipynb) | Finds the cases that are off track, and writes up why and what each is waiting for. |
 | [Send the unsure answers to a person](https://colab.research.google.com/github/GoldenPassport/gpai-community/blob/main/cookbooks/review-on-confidence.ipynb) | Measures how often answers are right at each level of confidence. |
+| [Route a form in two steps](https://colab.research.google.com/github/GoldenPassport/gpai-community/blob/main/cookbooks/route-a-form-in-two-steps.ipynb) | Chooses the team first, then asks that team's own question, with both steps in one trace. |
+| [Rewrite a draft until it passes](https://colab.research.google.com/github/GoldenPassport/gpai-community/blob/main/cookbooks/rewrite-a-draft-until-it-passes.ipynb) | Checks what a language model wrote, tells it which checks failed, and stops after a few tries. |
+| [Chase what a case still needs](https://colab.research.google.com/github/GoldenPassport/gpai-community/blob/main/cookbooks/chase-what-a-case-needs.ipynb) | Finds what each case is waiting for and from whom, then puts the ask into words. |
+| [Many items at once](https://colab.research.google.com/github/GoldenPassport/gpai-community/blob/main/cookbooks/many-items-at-once.ipynb) | Puts many questions in one call, sends a few calls at a time, and waits its turn. |
 
 You need a token with **Ask questions**: the first cell of each notebook asks for it and keeps it for that session
 only. The notebooks are made from the docs pages, so change a cookbook there, not here.
