@@ -13,7 +13,7 @@ about a case, design processes and checks, and see every decision traced.
 
 - **[Extend a question type](../../issues/new?template=extend-question-type.yml)**: a new setting, option or output for
   [a question type](https://docs.goldenpassport.com/questions/overview/): yes or no, a scale, a choice, words, checks,
-  compose a message, or a question about a case.
+  or a question about a case.
 - **[Propose a new question type](../../issues/new?template=new-question-type.yml)**: a different way of asking the
   model, with what it reads and what it answers.
 - **[Request a feature](../../issues/new?template=feature-request.yml)**: anything else in the app, the Playground,

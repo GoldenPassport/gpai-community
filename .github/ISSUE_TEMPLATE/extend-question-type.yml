@@ -17,7 +17,6 @@ body:
         - A choice (choice)
         - Words (lang, wrap)
         - Checks (check)
-        - Compose a message (compose)
         - About a case (assess_case, assess_completeness, next_step and the others)
         - Not sure
     validations:
