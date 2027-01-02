@@ -18,7 +18,7 @@ body:
         - words
         - extract
         - check
-        - A case question (case_performance, case_completeness, case_next_step)
+        - A case question (performance, completeness, next_step)
         - Not sure
     validations:
       required: true
@@ -26,7 +26,7 @@ body:
     id: which
     attributes:
       label: Which case question?
-      description: Only for a case question, such as case_next_step.
+      description: Only for a case question, such as next_step.
   - type: textarea
     id: need
     attributes:
